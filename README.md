@@ -7,6 +7,6 @@ Application de budget personnel pour Windows 10 et 11 (64 bits). Tes données re
 Windows peut afficher « Windows a protégé votre ordinateur », car le fichier n'a pas de certificat payant :
 clique sur « Informations complémentaires », puis sur « Exécuter quand même ».
 
-Empreinte SHA-256 : `8e3fd2d4ff67514d7843c9964a91efb479d40f143018f0083ddaa5b29a34de32`
+Empreinte SHA-256 : `31007e8c6e94d6a268b2d3c5f1c0e03ae937f4e88e87421702932217bacef783`
 
 Les mises à jour se font ensuite dans l'application.
