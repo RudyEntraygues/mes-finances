@@ -1,4 +1,4 @@
 {
- "infos": "{\"version\": \"2.5.2\", \"nouveautes\": [\"Correctif au niveau des calculs et onglet refais\"], \"fichier\": \"MesFinances-2.5.2.zip\", \"sha256\": \"94ebe50b20c81c8aa975fcacd06140af1fec77d9a8de5d5de963f63caf324400\"}",
- "signature": "-----BEGIN SSH SIGNATURE-----\nU1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAgJVF/wfssxQs3C9p4uwtEUXm0CM\nTkWytIW7h1Suz/TvcAAAAMbWVzLWZpbmFuY2VzAAAAAAAAAAZzaGE1MTIAAABTAAAAC3Nz\naC1lZDI1NTE5AAAAQPBXUvkY7bbq6sWZgxs9EkriNGhhcbyV8dFhoDzh+SS8P4WrBZf0cT\nHBYaO77KyWQ3csivOozogi1LM5Sb/tmQw=\n-----END SSH SIGNATURE-----\n"
+ "infos": "{\"version\": \"2.5.3\", \"nouveautes\": [\"Correctif des calculs\"], \"fichier\": \"MesFinances-2.5.3.zip\", \"sha256\": \"25b456981dbfb6f0d5f7c0a33dc7300fa547f273c3a73cd84ad1d7d422d6ffe2\"}",
+ "signature": "-----BEGIN SSH SIGNATURE-----\nU1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAgJVF/wfssxQs3C9p4uwtEUXm0CM\nTkWytIW7h1Suz/TvcAAAAMbWVzLWZpbmFuY2VzAAAAAAAAAAZzaGE1MTIAAABTAAAAC3Nz\naC1lZDI1NTE5AAAAQLbPJiK7vcRQtp26keEM8vjp3rabXThJbdh50o/V8kSUYVnYUVq3DD\n9kVJgF1Lm1u7EcJYHqqiuK9Zyu6UQzwwY=\n-----END SSH SIGNATURE-----\n"
 }
